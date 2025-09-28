@@ -1,0 +1,151 @@
+/* Общие стили */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f4f9;
+  color: #333;
+}
+
+/* Навигация */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #ff80ab, #ff4081);
+  padding: 1rem 2rem;
+  color: white;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+.logo {
+  font-size: 1.5rem;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffe4ec;
+  transform: scale(1.1);
+}
+
+/* Grid layout */
+.grid-layout {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "sidebar main"
+    "footer footer";
+  grid-template-columns: 250px 1fr;
+  grid-template-rows: auto 1fr auto;
+  min-height: 90vh;
+}
+
+/* Header */
+.header {
+  grid-area: header;
+  background: #ffebf0;
+  padding: 1.2rem;
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-align: center;
+  border-bottom: 2px solid #ffc1d9;
+}
+
+/* Sidebar */
+.sidebar {
+  grid-area: sidebar;
+  background: #fff;
+  padding: 1rem;
+  border-right: 2px solid #eee;
+  font-weight: bold;
+}
+
+.sidebar + a, .sidebar + br, .sidebar + a + br {
+  margin-left: 1rem;
+}
+
+/* Ссылки в сайдбаре */
+.grid-layout a {
+  display: block;
+  margin: 0.5rem 1rem;
+  padding: 0.5rem;
+  text-decoration: none;
+  color: #ff4081;
+  border-radius: 6px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.grid-layout a:hover {
+  background: #ffe4ec;
+  transform: translateX(5px);
+}
+
+/* Main */
+.main {
+  grid-area: main;
+  padding: 1.5rem;
+  background: #fff;
+  border-left: 2px solid #eee;
+  font-size: 1.1rem;
+}
+
+/* Footer */
+.footer {
+  grid-area: footer;
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+}
+/* Main */
+.main {
+  grid-area: main;
+  padding: 2rem;
+  background: #fafafa;
+  border-left: 2px solid #eee;
+
+  /* Карточка */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main .content-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  max-width: 600px;
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.main .content-card h2 {
+  margin-bottom: 1rem;
+  color: #ff4081;
+}
+
+.main .content-card p {
+  line-height: 1.6;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.footer {
+  text-align: center;
+  padding: 1rem;
+  background: #333;
+  color: white;
+}
